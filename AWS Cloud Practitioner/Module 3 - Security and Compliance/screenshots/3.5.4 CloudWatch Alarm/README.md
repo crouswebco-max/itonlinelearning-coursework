@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-alarm.png` | The 'Bill over 5 dollars' alarm in CloudWatch Alarms | ☐ |
-| `2-sns-confirmed.png` | The SNS subscription showing Confirmed | ☐ |
+| `1-alarm.png` | The 'Bill over 5 dollars' alarm in CloudWatch Alarms | ☑ |
+| `2-sns-confirmed.png` | The SNS subscription showing Confirmed | ☑ |
 
 ## Before you save a screenshot
 

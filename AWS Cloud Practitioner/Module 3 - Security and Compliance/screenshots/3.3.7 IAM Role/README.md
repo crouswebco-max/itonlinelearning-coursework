@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-role-trust.png` | The EC2-S3-ReadOnly role's Trust relationships tab | ☐ |
-| `2-role-permissions.png` | The role's Permissions tab | ☐ |
+| `1-role-trust.png` | The EC2-S3-ReadOnly role's Trust relationships tab | ☑ |
+| `2-role-permissions.png` | The role's Permissions tab | ☑ |
 
 ## Before you save a screenshot
 

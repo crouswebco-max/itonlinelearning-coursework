@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-user-permissions.png` | The test-readonly user's Permissions tab showing AmazonS3ReadOnlyAccess | ☐ |
-| `2-s3-allowed.png` | Signed in as test-readonly: the S3 bucket list opens | ☐ |
-| `3-ec2-denied.png` | Signed in as test-readonly: the 'not authorised' error in EC2 | ☐ |
+| `1-user-permissions.png` | The test-readonly user's Permissions tab showing AmazonS3ReadOnlyAccess | ☑ |
+| `2-s3-allowed.png` | Signed in as test-readonly: the S3 bucket list opens | ☑ |
+| `3-ec2-denied.png` | Signed in as test-readonly: the 'not authorised' error in EC2 | ☑ |
 
 ## Before you save a screenshot
 

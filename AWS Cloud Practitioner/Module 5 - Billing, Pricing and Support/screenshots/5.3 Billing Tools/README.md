@@ -5,7 +5,7 @@ Take these screenshots while doing the lab, and save them in this folder with th
 | File name | What it shows | Done |
 |---|---|---|
 | `1-cost-explorer.png` | Cost Explorer grouped by Service | ☐ |
-| `2-budgets.png` | The Budgets page | ☐ |
+| `2-budgets.png` | The Budgets page | ☑ |
 
 ## Before you save a screenshot
 

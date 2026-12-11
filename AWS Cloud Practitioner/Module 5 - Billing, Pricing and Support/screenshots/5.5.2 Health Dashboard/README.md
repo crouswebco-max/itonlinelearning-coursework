@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-account-health.png` | Your account health page | ☐ |
-| `2-service-health.png` | The service health page | ☐ |
+| `1-account-health.png` | Your account health page | ☑ |
+| `2-service-health.png` | The service health page | ☑ |
 
 ## Before you save a screenshot
 

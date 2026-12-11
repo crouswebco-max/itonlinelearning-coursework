@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-event-history.png` | CloudTrail Event history listing recent events | ☐ |
-| `2-event-detail.png` | One event opened, showing who, when and the source IP | ☐ |
-| `3-trail-created.png` | The trail in the Trails list | ☐ |
+| `1-event-history.png` | CloudTrail Event history listing recent events | ☑ |
+| `2-event-detail.png` | One event opened, showing who, when and the source IP | ☑ |
+| `3-trail-created.png` | The trail in the Trails list | ☑ |
 
 ## Before you save a screenshot
 
