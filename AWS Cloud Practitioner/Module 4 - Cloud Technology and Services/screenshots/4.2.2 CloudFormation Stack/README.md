@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-stack-complete.png` | cf-demo-stack showing CREATE_COMPLETE | ☐ |
-| `2-stack-outputs.png` | The Outputs tab showing BucketName | ☐ |
-| `3-vpc-stack.png` | demo-vpc-stack showing CREATE_COMPLETE | ☐ |
+| `1-stack-complete.png` | cf-demo-stack showing CREATE_COMPLETE | ☑ |
+| `2-stack-outputs.png` | The Outputs tab showing BucketName | ☑ |
+| `3-vpc-stack.png` | demo-vpc-stack showing CREATE_COMPLETE | ☑ |
 
 ## Before you save a screenshot
 

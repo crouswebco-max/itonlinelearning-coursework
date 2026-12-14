@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-stack-events.png` | demo-vpc-stack's Events tab | ☐ |
-| `2-vpc.png` | DemoVPC in Your VPCs, with 10.0.0.0/16 | ☐ |
-| `3-subnet.png` | DemoSubnet in Subnets, with 10.0.1.0/24 | ☐ |
+| `1-stack-events.png` | demo-vpc-stack's Events tab | ☑ |
+| `2-vpc.png` | DemoVPC in Your VPCs, with 10.0.0.0/16 | ☑ |
+| `3-subnet.png` | DemoSubnet in Subnets, with 10.0.1.0/24 | ☑ |
 
 ## Before you save a screenshot
 
