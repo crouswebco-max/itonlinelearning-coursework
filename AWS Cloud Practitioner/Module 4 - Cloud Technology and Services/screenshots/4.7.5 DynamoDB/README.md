@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-table-active.png` | The Movies table showing Active | ☐ |
-| `2-items.png` | Explore items showing your items | ☐ |
+| `1-table-active.png` | The Movies table showing Active | ☑ |
+| `2-items.png` | Explore items showing your items | ☑ |
 
 ## Before you save a screenshot
 
