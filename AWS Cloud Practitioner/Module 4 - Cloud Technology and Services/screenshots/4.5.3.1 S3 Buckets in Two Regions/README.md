@@ -4,7 +4,7 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-buckets-regions.png` | The S3 bucket list showing the two buckets and their Regions | ☐ |
+| `1-buckets-regions.png` | The S3 bucket list showing the two buckets and their Regions | ☑ |
 
 ## Before you save a screenshot
 

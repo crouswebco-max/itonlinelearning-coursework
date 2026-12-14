@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-bucket-object.png` | The bucket with your uploaded file | ☐ |
-| `2-access-denied.png` | The Object URL showing Access Denied (private by default) | ☐ |
+| `1-bucket-object.png` | The bucket with your uploaded file | ☑ |
+| `2-access-denied.png` | The Object URL showing Access Denied (private by default) | ☑ |
 
 ## Before you save a screenshot
 

@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-versions.png` | Show versions on, with two versions of notes.txt | ☐ |
-| `2-lifecycle-rule.png` | The archive-old-files lifecycle rule | ☐ |
+| `1-versions.png` | Show versions on, with two versions of notes.txt | ☑ |
+| `2-lifecycle-rule.png` | The archive-old-files lifecycle rule | ☑ |
 
 ## Before you save a screenshot
 

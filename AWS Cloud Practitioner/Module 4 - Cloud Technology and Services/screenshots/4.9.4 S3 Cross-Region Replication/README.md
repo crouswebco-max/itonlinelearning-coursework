@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-replication-rule.png` | The replication rule on the source bucket | ☐ |
-| `2-replicated-object.png` | The file in the destination bucket | ☐ |
+| `1-replication-rule.png` | The replication rule on the source bucket | ☑ |
+| `2-replicated-object.png` | The file in the destination bucket | ☑ |
 
 ## Before you save a screenshot
 
