@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-create-table.png` | The CREATE EXTERNAL TABLE query succeeding | ☐ |
-| `2-select-results.png` | SELECT * FROM demo.students showing the 7 students | ☐ |
+| `1-create-table.png` | The CREATE EXTERNAL TABLE query succeeding | ☑ |
+| `2-select-results.png` | SELECT * FROM demo.students showing the 7 students | ☑ |
 
 ## Before you save a screenshot
 
