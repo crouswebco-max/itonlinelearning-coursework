@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-lambda-test.png` | The Lambda test result with statusCode 200 | ☐ |
-| `2-api-route.png` | The HTTP API's GET /hello route | ☐ |
-| `3-hello-from-lambda.png` | The browser showing Hello from Lambda at /hello | ☐ |
+| `1-lambda-test.png` | The Lambda test result with statusCode 200 | ☑ |
+| `2-api-route.png` | The HTTP API's GET /hello route | ☑ |
+| `3-hello-from-lambda.png` | The browser showing Hello from Lambda at /hello | ☑ |
 
 ## Before you save a screenshot
 
