@@ -4,7 +4,7 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-parameters.png` | The two parameters in Parameter Store | ☐ |
+| `1-parameters.png` | The two parameters in Parameter Store | ☑ |
 | `2-cli-get-parameter.png` | CloudShell output of aws ssm get-parameter | ☐ |
 
 ## Before you save a screenshot
