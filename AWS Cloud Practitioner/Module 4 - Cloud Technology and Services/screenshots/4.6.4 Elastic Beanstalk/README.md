@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-environment-ok.png` | The environment with Health: Ok | ☐ |
-| `2-sample-app.png` | The sample app open in the browser | ☐ |
+| `1-environment-ok.png` | The environment with Health: Ok | ☑ |
+| `2-sample-app.png` | The sample app open in the browser | ☑ |
 
 ## Before you save a screenshot
 
