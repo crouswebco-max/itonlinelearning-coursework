@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-volume-attached.png` | The volume In-use, attached to the instance | ☐ |
-| `2-snapshot.png` | The snapshot in Snapshots | ☐ |
+| `1-volume-attached.png` | The volume In-use, attached to the instance | ☑ |
+| `2-snapshot.png` | The snapshot in Snapshots | ☑ |
 
 ## Before you save a screenshot
 
