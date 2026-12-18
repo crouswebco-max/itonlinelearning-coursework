@@ -4,10 +4,10 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-hello-page.png` | The 'Hello from AWS WAF Demo!' page through the load balancer | ☐ |
-| `2-web-acl-rule.png` | The web ACL's Rules tab showing block-test-query | ☐ |
-| `3-blocked-403.png` | The browser showing 403 Forbidden for /?q=attack | ☐ |
-| `4-sampled-requests.png` | The web ACL Overview showing the blocked request | ☐ |
+| `1-hello-page.png` | The 'Hello from AWS WAF Demo!' page through the load balancer | ☑ |
+| `2-web-acl-rule.png` | The web ACL's Rules tab showing block-test-query | ☑ |
+| `3-blocked-403.png` | The browser showing 403 Forbidden for /?q=attack | ☑ |
+| `4-sampled-requests.png` | The web ACL Overview showing the blocked request | ☑ |
 
 ## Before you save a screenshot
 
