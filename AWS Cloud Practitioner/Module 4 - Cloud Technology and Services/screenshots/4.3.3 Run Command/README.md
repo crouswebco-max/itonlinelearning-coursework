@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-fleet-manager.png` | Fleet Manager showing the instance Online | ☐ |
-| `2-command-success.png` | The Run Command showing Success | ☐ |
-| `3-command-output.png` | The output listing ssm-test.txt | ☐ |
+| `1-fleet-manager.png` | Fleet Manager showing the instance Online | ☑ |
+| `2-command-success.png` | The Run Command showing Success | ☑ |
+| `3-command-output.png` | The output listing ssm-test.txt | ☑ |
 
 ## Before you save a screenshot
 
