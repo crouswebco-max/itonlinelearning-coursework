@@ -4,9 +4,9 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-instance-running.png` | The instance Running with 2/2 checks passed | ☐ |
-| `2-hello-page.png` | The browser showing your Hello page from the public IP | ☐ |
-| `3-instance-connect.png` | EC2 Instance Connect terminal showing uptime | ☐ |
+| `1-instance-running.png` | The instance Running with 2/2 checks passed | ☑ |
+| `2-hello-page.png` | The browser showing your Hello page from the public IP | ☑ |
+| `3-instance-connect.png` | EC2 Instance Connect terminal showing uptime | ☑ |
 
 ## Before you save a screenshot
 
