@@ -4,8 +4,8 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-db-available.png` | lab-db showing Available | ☐ |
-| `2-db-endpoint.png` | The Connectivity & security tab showing the endpoint | ☐ |
+| `1-db-available.png` | lab-db showing Available | ☑ |
+| `2-db-endpoint.png` | The Connectivity & security tab showing the endpoint | ☑ |
 
 ## Before you save a screenshot
 
