@@ -4,7 +4,7 @@ Take these screenshots while doing the lab, and save them in this folder with th
 
 | File name | What it shows | Done |
 |---|---|---|
-| `1-secret-stored.png` | The DemoCredentials secret in the Secrets Manager list | ☐ |
+| `1-secret-stored.png` | The DemoCredentials secret in the Secrets Manager list | ☑ |
 | `2-cli-retrieve.png` | CloudShell output of aws secretsmanager get-secret-value --secret-id DemoCredentials | ☐ |
 
 ## Before you save a screenshot
